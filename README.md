@@ -11,7 +11,7 @@ MineCat turns new cats into useful friends who can help you with a variety of jo
 
 - Minecraft 1.20.1
 - Fabric Loader ≥0.16.9
-- Java 17 or higher
+- Java 17 or higher (the mod is compiled for Java 17; CI builds with JDK 21)
 - Fabric API
 
 ## Features
@@ -50,7 +50,7 @@ MineCat turns new cats into useful friends who can help you with a variety of jo
 
 1. Install [Fabric Loader](https://fabricmc.net/use/) (version 0.16.9 or higher)
 2. Install [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api)
-3. Download the latest version of MineCat mod
+3. Download the latest version of MineCat from the [Releases page](https://github.com/CoriumCake/minecat/releases)
 4. Place both .jar files in your Minecraft mods folder
    - Windows: `%appdata%/.minecraft/mods`
    - Linux: `~/.minecraft/mods`
@@ -90,6 +90,7 @@ This project is developed by 6 computer science students at SUT (Suranaree Unive
    ```bash
    ./gradlew build
    ```
+   Building requires JDK 17 or newer (CI uses JDK 21).
 4. Find the built jar in `build/libs`
 
 ## License
@@ -98,7 +99,14 @@ This project is licensed under CC0-1.0 (Creative Commons Zero v1.0 Universal)
 
 ## Credits
 
-Created by 6 computer science students at SUT.
+Created by 6 computer science students at SUT:
+
+- [@CoriumCake](https://github.com/CoriumCake)
+- [@fusetanya](https://github.com/fusetanya)
+- [@boyboy5588](https://github.com/boyboy5588)
+- Zearo
+- korn21111
+- Appeer
 
 ## Contributing
 
@@ -113,6 +121,5 @@ Created by 6 computer science students at SUT.
 For issues and suggestions:
 - Open an issue on GitHub
 - Contact the development team through the project's GitHub page
-- 
 
 Made with ❤️ by SUT Computer Science students
