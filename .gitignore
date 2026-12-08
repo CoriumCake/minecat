@@ -65,3 +65,11 @@ local.properties
 gradle_*.txt
 run_*.txt
 *_error.txt
+
+# AI tool files
+.agents/
+.claude/
+.cursor/
+skills-lock.json
+AGENTS.md
+CLAUDE.md
