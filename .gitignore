@@ -60,3 +60,8 @@ usernamecache.json
 # Local Development
 local.properties
 .env
+
+# Local build/run output
+gradle_*.txt
+run_*.txt
+*_error.txt
